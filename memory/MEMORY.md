@@ -1,0 +1,12 @@
+- [Custom mission group mod goal](custom-mission-group-goal.md) — host-only operation picker; ops sync as settingsId+seed only, so swap whole vanilla rows
+- [War board sync facts](war-board-sync-facts.md) — operationSettingsId=op row id chosen by effect set; settingsHash=biome; host board syncs to joiners (claim)
+- [Reply in Chinese](reply-in-chinese.md) — 所有回覆用繁體中文
+- [host-custom-operations reference](host-custom-operations-ref.md) — 現有主機 mod 0.2.0：戰況板位址、刷新 hook、地貌改落點
+- [Custom mission tools survey](custom-mission-tools-survey.md) — 各自訂任務工具的客機處理；只有「選原版」能讓客機免 mod
+- [Havoc CT mission editing](havoc-ct-mission-editing.md) — Havoc 修改器改地形 hash、行動範本/種子/修飾、飛鷹風暴的位置
+- [Dark Fluid port state](darkfluid-port-state.md) — v1.3 可完整打完：載入時改投放點開關和部署只剩一步；未解項目與檔案位置
+- [Dark Fluid research log](darkfluid-mission-trigger.md) — 暗流體／TCS 移植逐版研究紀錄（11-26～12-03），細節與位址都在這
+- [HD2 port rules](hd2-port-rules.md) — 不改遊戲檔、關遊戲才安裝、移除的 mod 先問、個資與遊戲資料不上傳
+- [HD2 native first](hd2-native-first.md) — 任務走遊戲原生邏輯；載入時改資料可以，mod 強推與改任務組不行；要原版資源
+- [host-ops GitHub repo](host-ops-github.md) — 公開於 cainiao524/HD2-Host-Operations；更新時要從暫存副本重新整理 AGENTS.md
+- [Dark Fluid GitHub backup](darkfluid-github-backup.md) — 私人庫 cainiao524/HD2-DarkFluid-Port（v1.3，HANDOFF.md）；不含遊戲檔
